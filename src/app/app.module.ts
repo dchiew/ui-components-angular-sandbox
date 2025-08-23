@@ -7,10 +7,11 @@ import { AppComponent } from './app.component';
 
 import '@abgov/web-components';
 import {
-  AngularComponentsModule,
-  GoabAppFooter,
-  GoabAppHeader,
-  GoabColumnLayout,
+  //AngularComponentsModule,
+  //GoaAppFooter,
+  //GoabAppHeader,
+  //GoabColumnLayout,
+  GoabSpacer,
   GoabMicrositeHeader
 } from '@abgov/angular-components';
 
@@ -23,11 +24,12 @@ import {
     AppRoutingModule,
     FormsModule,
     ReactiveFormsModule,
-    AngularComponentsModule,
-    GoabColumnLayout,
+    //AngularComponentsModule,
+    //GoabColumnLayout,
+    GoabSpacer,
     GoabMicrositeHeader,
-    GoabAppHeader,
-    GoabAppFooter,
+    //GoabAppHeader,
+    //GoabAppFooter,
   ],
   providers: [],
   bootstrap: [AppComponent],

@@ -1,26 +1,48 @@
-<goab-column-layout>
+<goa-column-layout>
   <section slot="header">
     <goab-microsite-header
       type="beta"
       version="Angular 1.0"
       feedbackUrl="https://github.com/GovAlta/ui-components/issues/new/choose">
     </goab-microsite-header>
-    <goab-app-header url="/" heading="Design system templates" maxContentWidth="100%">
-    </goab-app-header>
+    <goa-app-header url="/" heading="Design system templates" maxContentWidth="100%">
+    </goa-app-header>
   </section>
 
   <goa-page-block width="100%">
-   <!-- Write your code here -->
+    <!-- Write your code here -->
+    <div class="lto-container">
+      <goa-spacer vspacing="3xl"></goa-spacer>
 
+      <goa-details class="left-section" heading="Your search" [open]="true">
+        <div class="search-type-container">
+          <goa-form-item label="Select search type" data-testid="search-type-form-item">
+            <goa-dropdown
+              relative="true"
+              name="searchType"
+              goaValue
+              [formControl]="searchTypeFormControl"
+              (_change)="onSearchTypeChange($event)"
+              width="100%"
+              testid="search-type-dropdown"
+            >
+              @for (searchType of searchTypes; track searchType) {
+                <goa-dropdown-item [value]="searchType.id" [label]="searchType.name"
+                  [attr.testid]="'search-type-dropdown-item-' + searchType.id"></goa-dropdown-item>
+              }
+            </goa-dropdown>
+          </goa-form-item>
+        </div>
+      </goa-details>
 
-
+    </div>
 
 
   </goa-page-block>
 
   <section slot="footer">
-    <goab-app-footer maxContentWidth="100%">
-      <goab-app-footer-meta-section slot="meta">
+    <goa-app-footer maxContentWidth="100%">
+      <goa-app-footer-meta-section slot="meta">
         <a href="https://goa-dio.slack.com/archives/C02PLLT9HQ9">
           Get help
         </a>
@@ -30,7 +52,7 @@
         <a href="https://github.com/GovAlta/ui-components/issues/new/choose">
           Contribute
         </a>
-      </goab-app-footer-meta-section>
-    </goab-app-footer>
+      </goa-app-footer-meta-section>
+    </goa-app-footer>
   </section>
-</goab-column-layout>
+</goa-column-layout>
